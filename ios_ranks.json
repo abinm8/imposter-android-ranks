@@ -4973,11 +4973,11 @@
   "country": "UAE",
   "code": "ae",
   "region": "Gulf",
-  "rank": 64,
+  "rank": 85,
   "best_rank": 64,
-  "readings": 1,
+  "readings": 2,
   "ratings": 13,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -4987,9 +4987,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -4999,9 +4999,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5011,9 +5011,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5023,9 +5023,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 20,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5033,11 +5033,11 @@
   "country": "Bahrain",
   "code": "bh",
   "region": "Gulf",
-  "rank": 51,
+  "rank": null,
   "best_rank": 51,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5047,9 +5047,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5059,9 +5059,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 12,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5071,9 +5071,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 15,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5083,9 +5083,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 21,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5095,9 +5095,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 1,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5105,11 +5105,11 @@
   "country": "India",
   "code": "in",
   "region": "Home",
-  "rank": 27,
-  "best_rank": 27,
-  "readings": 1,
+  "rank": 23,
+  "best_rank": 23,
+  "readings": 2,
   "ratings": 307,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5117,11 +5117,11 @@
   "country": "Kuwait",
   "code": "kw",
   "region": "Gulf",
-  "rank": null,
-  "best_rank": null,
-  "readings": 1,
+  "rank": 100,
+  "best_rank": 100,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5131,9 +5131,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5143,9 +5143,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5155,9 +5155,9 @@
   "region": "Other",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5167,9 +5167,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 0,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5179,9 +5179,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 1,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5189,11 +5189,11 @@
   "country": "Oman",
   "code": "om",
   "region": "Gulf",
-  "rank": 36,
+  "rank": 69,
   "best_rank": 36,
-  "readings": 1,
+  "readings": 2,
   "ratings": 1,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5203,9 +5203,9 @@
   "region": "Gulf",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 10,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5215,9 +5215,9 @@
   "region": "Gulf",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 4,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5227,9 +5227,9 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 2,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  },
  {
   "date": "2026-12-04",
@@ -5239,8 +5239,8 @@
   "region": "Diaspora",
   "rank": null,
   "best_rank": null,
-  "readings": 1,
+  "readings": 2,
   "ratings": 26,
-  "updated": "2026-12-04T10:19:11Z"
+  "updated": "2026-12-04T19:46:23Z"
  }
 ]
